@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 05 - Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="weather-card" aria-labelledby="appTitle">
+      <div class="intro">
+        <h1 id="appTitle">Weather App</h1>
+        <p class="subtitle">
+          Search for any city or use your current location to fetch live weather details.
+        </p>
+      </div>
+
+      <form class="search-bar" id="searchForm">
+        <label class="sr-only" for="locationInput">Enter a city</label>
+        <input
+          id="locationInput"
+          type="text"
+          placeholder="Search by city name"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="primary-btn">Search</button>
+        <button type="button" class="secondary-btn" id="locationBtn">Use My Location</button>
+      </form>
+
+      <p class="status-message" id="statusMessage">Enter a city to get started.</p>
+
+      <section class="weather-panel hidden" id="weatherPanel" aria-live="polite">
+        <div class="overview">
+          <div>
+            <p class="location-name" id="locationName">--</p>
+            <p class="weather-description" id="weatherDescription">--</p>
+          </div>
+          <div class="temperature-block">
+            <span class="weather-icon" id="weatherIcon">SUN</span>
+            <span class="temperature" id="temperature">-- C</span>
+          </div>
+        </div>
+
+        <div class="details-grid">
+          <article class="detail-card">
+            <span class="detail-label">Feels Like</span>
+            <strong id="feelsLike">-- C</strong>
+          </article>
+          <article class="detail-card">
+            <span class="detail-label">Wind Speed</span>
+            <strong id="windSpeed">-- km/h</strong>
+          </article>
+          <article class="detail-card">
+            <span class="detail-label">Humidity</span>
+            <strong id="humidity">--%</strong>
+          </article>
+          <article class="detail-card">
+            <span class="detail-label">Day / Night</span>
+            <strong id="dayNight">--</strong>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
